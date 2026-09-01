@@ -222,7 +222,7 @@ This project is licenced under Apache-2.0 license — all rights are reserved - 
 
 **Dhurgham Alsaadi** 
 
-- **Project:** [Sortline](https://github.com/dhurghamCreation/Sortline)  sortline.vercel.app
+- **Project:** [Sortline](https://github.com/dhurghamCreation/Sortline)  https://sortline.vercel.app/
 - Built with curiosity, clean design, one `index.html`, and a genuine hope that better bins make better neighbours.
 
 > *"Recycling rules are set by your municipality, not physics."* — **Sortline, by Dhurgham Alsaadi**
