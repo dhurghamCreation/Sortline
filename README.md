@@ -1,4 +1,4 @@
-# ♻️ Sortline — Hyper-Local Waste & Recycling Advisor
+#  Sortline — Hyper-Local Waste & Recycling Advisor
 
 ![Made with Vanilla JS](https://img.shields.io/badge/Made%20with-Vanilla%20JS-f7df1e?style=for-the-badge&logo=javascript&logoColor=000)
 ![Single File](https://img.shields.io/badge/Architecture-Single%20HTML%20File-2f6f8f?style=for-the-badge)
@@ -12,7 +12,7 @@ Sortline is a **hyper-local, privacy-first waste & recycling advisor** that runs
 
 ---
 
-## 🧠 The Problem & The Sortline Answer
+##  The Problem & The Sortline Answer
 
 **The problem:** Recycling rules are set by *municipalities*, not physics. In Dublin, bottle caps stay on. In Berlin, plastic film goes in the yellow bin. In NYC, film goes in the trash. The same object can be handled four different ways in four different cities — and most people just… guess.
 
@@ -28,50 +28,50 @@ Sortline is a **hyper-local, privacy-first waste & recycling advisor** that runs
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-### 📸 Snap-and-Sort (AI Photo Sorting)
+###  Snap-and-Sort (AI Photo Sorting)
 - Photograph an item with the camera or upload an image from your gallery.
 - **TensorFlow.js + MobileNet** classify the item **entirely on your device** — no server, no upload, no account needed.
 - Top-5 predictions are aggregated and mapped onto **9 waste categories**, then routed to the correct local bin.
 - **Wrong guess?** Tap an alternative prediction or pick the correct category manually — corrections are cached and improve future results *for everyone*.
 - **Batch mode:** scan several items in a row and get a grouped summary at the end.
 
-### 🔍 Barcode Lookup
+###  Barcode Lookup
 - Scan the barcode of any packaged product with the camera, or type the number in manually.
 - Fetches **real packaging/material data** from the **Open Food Facts** database to determine the most accurate category.
 
-### 🏙️ Hyper-Local Rules (79 Cities · 44 Countries)
+###  Hyper-Local Rules (79 Cities · 44 Countries)
 - Every city ships with a full, municipality-grade ruleset: the exact **bin name**, plus a **practical note** ("leave the cap on", "flatten and keep dry", "never in any household bin").
 - Rules are searchable and fully readable as a "local ruleset" reference.
 - Special rules are surfaced too — e.g. Berlin's *Pfand* deposit bottles go back to the retailer, not in any bin.
 
-### 📍 Automatic Location Detection
+###  Automatic Location Detection
 - One tap and Sortline **reverse-geocodes your coordinates** (BigDataCloud + OpenStreetMap Nominatim) and auto-selects your municipality.
 - No GPS access? Pick from the dropdown or type a city name with live suggestions.
 
-### 🗺️ Drop-off Points ("Locate")
+###  Drop-off Points ("Locate")
 - Curated pointers to the right place for anything that should **not** go in a household bin — e-waste, batteries, glass, textiles, hazardous waste — with a direct **Google Maps** link.
 
-### 🏅 Rewards, Streaks & Real Impact
+###  Rewards, Streaks & Real Impact
 - Earn **points** for every scan (10 pts) and for confirming/correcting the AI (5 pts).
 - Keep a **daily streak**, unlock **badges** (*First Scan*, *Century Club*, *7-Day Streak*, *Barcode Pro*, *Serial Sorter*).
 - Watch your **environmental impact** grow in real time: kg of waste correctly sorted and **kg of CO₂ avoided**.
 
-### 🔔 Smart Reminders
+###  Smart Reminders
 - Set collection-day reminders per bin type; Sortline notifies you **the night before** your bin goes out.
 
-### 👥 Local Community Reports
+###  Local Community Reports
 - Flag an overflowing bin, a broken drop-off, or a tip for neighbours.
 - Reports appear in a live community feed, scoped per the app's storage backend (shared when hosted, device-local when run as a file).
 
-### 🎨 Design
+###  Design
 - A bold, neo-utilitarian UI with **Space Grotesk**, **IBM Plex Sans** and **IBM Plex Mono**.
 - **Light & dark themes**, color-coded waste categories, toast notifications, offline banner and a fully responsive, mobile-first layout.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Why |
 |---|---|---|
@@ -86,12 +86,12 @@ Sortline is a **hyper-local, privacy-first waste & recycling advisor** that runs
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 Sortline is a **single static file** with no dependencies to install and no build step.
 
 ### Option A — Just open it
-Double-click `index.html`. Done. ✅
+Double-click `index.html`. Done. 
 *(The camera and geolocation features work best over HTTP(S)/localhost because browsers require a "secure context" to access them.)*
 
 ### Option B — Run a local server (recommended)
@@ -121,7 +121,7 @@ Upload `index.html` to any static host — GitHub Pages, Netlify, Vercel, Cloudf
 
 ---
 
-## 🧭 How to Use It
+##  How to Use It
 
 1. **Set your city** — tap **Detect my location** (one-tap reverse geocode), pick from the dropdown, or start typing a city name.
 2. **Scan (or barcode)** — hit **Snap-and-sort**, photograph/upload an item or scan its barcode. Sortline shows the item's predicted category, the **exact local bin/container**, and a practical tip.
@@ -132,7 +132,7 @@ Upload `index.html` to any static host — GitHub Pages, Netlify, Vercel, Cloudf
 
 ---
 
-## 🏅 Gamification & Impact
+##  Gamification & Impact
 
 | Mechanic | Details |
 |---|---|
@@ -146,7 +146,7 @@ Upload `index.html` to any static host — GitHub Pages, Netlify, Vercel, Cloudf
 
 ---
 
-## 🔒 Data & Privacy
+##  Data & Privacy
 
 - **Your photos never leave your device.** Image classification runs entirely on-device with TensorFlow.js — there is no photo upload, no server, no analytics pixel.
 - **Local-first storage.** Everything (points, history, reminders, reports, theme, corrections) is persisted through the `StorageBackend` abstraction, which prefers a native shared backend when the app is hosted, and otherwise falls back to `localStorage` on your device.
@@ -155,7 +155,7 @@ Upload `index.html` to any static host — GitHub Pages, Netlify, Vercel, Cloudf
 
 ---
 
-## 🔬 Under the Hood
+##  Under the Hood
 
 The entire application lives in **`index.html`** (~2,800 lines, ~200 KB) and is organized into clearly-labeled sections:
 
@@ -190,7 +190,7 @@ index.html
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] More cities — rules are added one by one, municipality-grade (contributions very welcome!)
 - [ ] Cloud sync & real accounts via a hosted backend (`StorageBackend` is already backend-ready)
@@ -201,7 +201,7 @@ index.html
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Sortline is a single-file project, which makes contributing wonderfully simple:
 
@@ -212,15 +212,15 @@ Sortline is a single-file project, which makes contributing wonderfully simple:
 
 ---
 
-## 📄 License
+##  License
 
 This project is **not yet licensed** — all rights are reserved by the author until a license (e.g. MIT) is explicitly added. If you'd like to use, adapt, or extend Sortline, get in touch first.
 
 ---
 
-## 👤 Author
+##  Author
 
-**Dhurgham Alsaadi** 🚀
+**Dhurgham Alsaadi** 
 
 - **Project:** [Sortline](https://github.com/dhurghamCreation/Sortline)
 - Built with curiosity, clean design, one `index.html`, and a genuine hope that better bins make better neighbours.
