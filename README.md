@@ -214,7 +214,7 @@ Sortline is a single-file project, which makes contributing wonderfully simple:
 
 ##  License
 
-This project is **not yet licensed** — all rights are reserved by the author until a license (e.g. MIT) is explicitly added. If you'd like to use, adapt, or extend Sortline, get in touch first.
+This project is licenced under Apache-2.0 license — all rights are reserved - If you'd like to use, adapt, or extend Sortline, get in touch first.
 
 ---
 
